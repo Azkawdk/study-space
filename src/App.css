@@ -653,6 +653,7 @@ footer {
     background: rgba(255, 255, 255, 0.95);
 }
 
+/* tombol tutup di JSX kosong, jadi tanda X digambar lewat CSS */
 .modal-close::before {
     content: '\00d7';
     font-size: 1.6rem;
