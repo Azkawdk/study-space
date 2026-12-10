@@ -129,10 +129,6 @@ export default function App() {
             <span className="saved-count">{saved.length}</span>
           </button>
         </nav>
-
-        <button className="profile-button" aria-label="Profile">
-          RA
-        </button>
       </header>
 
       <main id="top" className="page-wrap">
@@ -175,7 +171,6 @@ export default function App() {
               placeholder="Cari nama tempat atau jenis tempat..."
               aria-label="Cari tempat"
             />
-            <kbd>↵</kbd>
           </div>
 
           <button
@@ -186,7 +181,7 @@ export default function App() {
                 ?.scrollIntoView({ behavior: 'smooth' })
             }
           >
-            Cari tempat <span>→</span>
+            Cari tempat
           </button>
         </section>
 
@@ -204,11 +199,6 @@ export default function App() {
                   ? 'Tempat yang kamu simpan.'
                   : 'Data tempat berdasarkan dataset yang tersedia.'}
               </p>
-            </div>
-
-            <div className="result-meta">
-              <span className="live-dot"></span>
-              {filtered.length} tempat ditemukan
             </div>
           </div>
 

@@ -264,15 +264,6 @@ h4 {
     box-shadow: 0 0 0 2px var(--primary);
 }
 
-kbd {
-    padding: 2px 8px;
-    border: 1px solid var(--line);
-    border-radius: 6px;
-    background: var(--white);
-    color: var(--muted);
-    font-size: 0.8rem;
-}
-
 .search-button {
     display: inline-flex;
     align-items: center;
@@ -313,26 +304,6 @@ kbd {
 .section-subtitle {
     margin-top: 6px;
     color: var(--muted);
-}
-
-.result-meta {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 14px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--white);
-    font-size: 0.9rem;
-    font-weight: 600;
-    white-space: nowrap;
-}
-
-.live-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--secondary);
 }
 
 .category-row {
@@ -552,7 +523,6 @@ kbd {
     color: var(--muted);
 }
 
-
 .card-footer {
     display: flex;
     align-items: center;
@@ -683,7 +653,6 @@ footer {
     background: rgba(255, 255, 255, 0.95);
 }
 
-/* tombol tutup di JSX kosong, jadi tanda X digambar lewat CSS */
 .modal-close::before {
     content: '\00d7';
     font-size: 1.6rem;
